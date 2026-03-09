@@ -22,196 +22,197 @@
         </div>
     </header>
     <main class="main mt-3">
-        <section class="main-container row">
+        <div class="container">
+            <section class="main-container row">
+                <aside class="aside-left-container col ps-4">
+                    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="img/racconfirstslide.jpg" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/racconsecondslide.jpg" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/raccoonfourthslide.jpg" class="d-block w-100">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/raccoonthirdslide.jpg" class="d-block w-100">
+                            </div>
+                        </div>
 
-            <aside class="aside-left-container col ps-4">
-                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img src="img/racconfirstslide.jpg" class="d-block w-100">
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </aside>
+
+
+                <div class="mid-container col-6">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cOne" aria-expanded="true" aria-controls="cOne">
+                                    Хто такі єноти?
+                                </button>
+                            </h2>
+
+                            <div id="cOne" class="accordion-collapse collapse" aria-labelledby="hOne"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Єноти — це всеїдні ссавці з родини єнотових. Найвідоміший вид — Єнот, якого легко
+                                    впізнати за «маскою» на мордочці та смугастим хвостом.
+                                </div>
+                            </div>
                         </div>
-                        <div class="carousel-item">
-                            <img src="./img/racconsecondslide.jpg" class="d-block w-100">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hTwo">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cTwo" aria-expanded="true" aria-controls="cTwo">
+                                    Скільки живуть Єноти?
+                                </button>
+                            </h2>
+
+                            <div id="cTwo" class="accordion-collapse collapse" aria-labelledby="hTwo"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Єноти (Єнот) живуть по-різному залежно від умов:
+                                    У дикій природі: зазвичай 2–5 років
+                                    (через хижаків, хвороби, ДТП, холод і нестачу їжі)
+                                    У неволі (зоопарки, притулки): 10–15 років, інколи навіть до 20 років
+                                </div>
+                            </div>
                         </div>
-                        <div class="carousel-item">
-                            <img src="./img/raccoonfourthslide.jpg" class="d-block w-100">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hThree">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cThree" aria-expanded="true" aria-controls="cThree">
+                                    Чому єноти добре почуваються в містах?
+                                </button>
+                            </h2>
+
+                            <div id="cThree" class="accordion-collapse collapse" aria-labelledby="hThree"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Бо вони:
+
+                                    дуже розумні
+
+                                    їдять майже все
+
+                                    легко знаходять укриття (горища, підвали)
+
+                                    швидко адаптуються до людей
+
+                                    Тому міста для них — справжній «шведський стіл» 😅
+                                </div>
+                            </div>
                         </div>
-                        <div class="carousel-item">
-                            <img src="./img/raccoonthirdslide.jpg" class="d-block w-100">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hFour">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cFour" aria-expanded="true" aria-controls="cFour">
+                                    Що їдять єноти?
+                                </button>
+                            </h2>
+
+                            <div id="cFour" class="accordion-collapse collapse" aria-labelledby="hFour"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Єноти — всеїдні. Їхній раціон включає:
+
+                                    фрукти, ягоди, горіхи
+
+                                    комах, рибу, жаб
+
+                                    яйця птахів
+
+                                    залишки людської їжі
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hFive">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cFive" aria-expanded="true" aria-controls="cFive">
+                                    Чому єноти «миють» їжу?
+                                </button>
+                            </h2>
+
+                            <div id="cFive" class="accordion-collapse collapse" aria-labelledby="hFive"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Це міф. Насправді єноти не миють їжу, а обмацують її лапами, щоб краще відчути форму
+                                    та
+                                    текстуру. Їхні лапи дуже чутливі.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="hSix">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#cSix" aria-expanded="false" aria-controls="cSix">
+                                    Чи небезпечні єноти для людей?
+                                </button>
+                            </h2>
+
+                            <div id="cSix" class="accordion-collapse collapse" aria-labelledby="hSix"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Зазвичай — ні, якщо їх не провокувати. Але вони можуть:
+
+                                    кусатися при захисті
+
+                                    переносити хвороби (наприклад, сказ)
+
+                                    Тому годувати чи чіпати диких єнотів не варто.
+                                </div>
+                            </div>
                         </div>
                     </div>
-
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon"></span>
-                    </button>
-
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon"></span>
-                    </button>
                 </div>
-
-            </aside>
-
-
-            <div class="mid-container col-6">
-                <div class="accordion" id="faqAccordion">
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hOne">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cOne" aria-expanded="true" aria-controls="cOne">
-                                Хто такі єноти?
-                            </button>
-                        </h2>
-
-                        <div id="cOne" class="accordion-collapse collapse" aria-labelledby="hOne"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Єноти — це всеїдні ссавці з родини єнотових. Найвідоміший вид — Єнот, якого легко
-                                впізнати за «маскою» на мордочці та смугастим хвостом.
-                            </div>
+                <aside class="aside-right-container col pe-4">
+                    <form class="">
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Ваша пошта</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" placeholder="example@gmail.com">
+                            <div id="emailHelp" class="form-text">Ми нікому не скажемо ваші дані.</div>
                         </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hTwo">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cTwo" aria-expanded="true" aria-controls="cTwo">
-                                Скільки живуть Єноти?
-                            </button>
-                        </h2>
-
-                        <div id="cTwo" class="accordion-collapse collapse" aria-labelledby="hTwo"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Єноти (Єнот) живуть по-різному залежно від умов:
-                                У дикій природі: зазвичай 2–5 років
-                                (через хижаків, хвороби, ДТП, холод і нестачу їжі)
-                                У неволі (зоопарки, притулки): 10–15 років, інколи навіть до 20 років
-                            </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Пароль</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1"
+                                placeholder="password123">
                         </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hThree">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cThree" aria-expanded="true" aria-controls="cThree">
-                                Чому єноти добре почуваються в містах?
-                            </button>
-                        </h2>
-
-                        <div id="cThree" class="accordion-collapse collapse" aria-labelledby="hThree"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Бо вони:
-
-                                дуже розумні
-
-                                їдять майже все
-
-                                легко знаходять укриття (горища, підвали)
-
-                                швидко адаптуються до людей
-
-                                Тому міста для них — справжній «шведський стіл» 😅
-                            </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword2" class="form-label">Підтвердіть ваш пароль</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
                         </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hFour">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cFour" aria-expanded="true" aria-controls="cFour">
-                                Що їдять єноти?
-                            </button>
-                        </h2>
-
-                        <div id="cFour" class="accordion-collapse collapse" aria-labelledby="hFour"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Єноти — всеїдні. Їхній раціон включає:
-
-                                фрукти, ягоди, горіхи
-
-                                комах, рибу, жаб
-
-                                яйця птахів
-
-                                залишки людської їжі
-                            </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Запам'ятати мене</label>
                         </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hFive">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cFive" aria-expanded="true" aria-controls="cFive">
-                                Чому єноти «миють» їжу?
-                            </button>
-                        </h2>
-
-                        <div id="cFive" class="accordion-collapse collapse" aria-labelledby="hFive"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Це міф. Насправді єноти не миють їжу, а обмацують її лапами, щоб краще відчути форму та
-                                текстуру. Їхні лапи дуже чутливі.
-                            </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Я не робот </label>
                         </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header" id="hSix">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#cSix" aria-expanded="false" aria-controls="cSix">
-                                Чи небезпечні єноти для людей?
-                            </button>
-                        </h2>
-
-                        <div id="cSix" class="accordion-collapse collapse" aria-labelledby="hSix"
-                            data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Зазвичай — ні, якщо їх не провокувати. Але вони можуть:
-
-                                кусатися при захисті
-
-                                переносити хвороби (наприклад, сказ)
-
-                                Тому годувати чи чіпати диких єнотів не варто.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <aside class="aside-right-container col pe-4">
-                <form class="">
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Ваша пошта</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
-                            placeholder="example@gmail.com">
-                        <div id="emailHelp" class="form-text">Ми нікому не скажемо ваші дані.</div>
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputPassword1" class="form-label">Пароль</label>
-                        <input type="password" class="form-control" id="exampleInputPassword1"
-                            placeholder="password123">
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleInputPassword2" class="form-label">Підтвердіть ваш пароль</label>
-                        <input type="password" class="form-control" id="exampleInputPassword1">
-                    </div>
-                    <div class="mb-3 form-check">
-                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                        <label class="form-check-label" for="exampleCheck1">Запам'ятати мене</label>
-                    </div>
-                    <div class="mb-3 form-check">
-                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                        <label class="form-check-label" for="exampleCheck1">Я не робот </label>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Підтвердити</button>
-                </form>
-            </aside>
-        </section>
+                        <button type="submit" class="btn btn-primary">Підтвердити</button>
+                    </form>
+                </aside>
+            </section>
+        </div>
     </main>
     <footer class="container-fluid mt-5 bg-black">
         <div class="container">
