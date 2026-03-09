@@ -1,0 +1,16 @@
+.header-list {
+    list-style: none;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.header-list {
+    margin-bottom: 0;
+}
+
+.gap {
+    gap: 50px;
+}
